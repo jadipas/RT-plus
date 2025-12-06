@@ -1,0 +1,96 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data and Model files
+/data
+data.json
+/experiments
+traj_fre20_noisy_20000.json
+training_*.json
+data1.json
+50k_wb.json
+50k_wpb.json
+50k_*.json
+*.pkl
+*.pickle
+
+# Checkpoints and logs
+checkpoints/
+/logs/
+*.pth
+*.pt
+*.log
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Generated maps (optional - uncomment if you don't want to commit maps)
+# maps_small/
+# maps_test/
+
+# Output files
+*.png
+*.jpg
+*.gif
+*.mp4
+!2d_projected_grid_0.png
+!3d_outlined_area_with_obstacle_goal_and_agent.png
+!data1.png
+!exp1-1.png
+!exp1-2.png
+!exp1-3.png
+!exp1-4.png
+!exp1-5.png
+!exp1-6.png
+!exp1-7.png
+!exp1-8.png
+!g_map1.png
+!g_map2.png 
+!g_map3.png
+!rtp_arch.png
+
+# TensorBoard
+runs/
+events.out.tfevents.*
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyBullet
+*.bullet

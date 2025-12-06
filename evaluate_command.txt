@@ -1,0 +1,1 @@
+python evaluate.py --conf config/test_config.json --data_path ../traj_fre20_noisy_20000.json --checkpoint ../checkpoint_finetune/epoch12_finetune_ade17.76.pth
